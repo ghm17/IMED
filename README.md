@@ -4,11 +4,11 @@ IMED is a statistical framework to perform Integrative Mutation and Expression a
 
 ## Requirements:
 The statistical computing software R (tested with 4.2.0) and the following R packages are required:
-* [data.table](https://CRAN.R-project.org/package=data.table) (tested with 1.17.0)
-* [optparse](https://CRAN.R-project.org/package=optparse) (tested with 1.7.5)
-* [gtools](https://CRAN.R-project.org/package=gtools) (tested with 3.9.5)
-* [Biostrings](https://bioconductor.org/packages//release/bioc/html/Biostrings.html) (tested with 2.66.0)
-* [dndscv](https://github.com/im3sanger/dndscv) (tested with 0.0.1.0)
+* [data.table](https://CRAN.R-project.org/package=data.table) (1.17.0)
+* [optparse](https://CRAN.R-project.org/package=optparse) (1.7.5)
+* [gtools](https://CRAN.R-project.org/package=gtools) (3.9.5)
+* [Biostrings](https://bioconductor.org/packages//release/bioc/html/Biostrings.html) (2.66.0)
+* [dndscv](https://github.com/im3sanger/dndscv) (0.0.1.0)
 
 ## Step1. Running dNdScv derives gene-level driver signal which will be incorporated as priors for IMED
 
@@ -105,3 +105,4 @@ Output IMED result (`OUTDIR/IMED_result.txt`): A text file with a header line (*
 If you use the software of IMED, please cite: 
 
 The dNdScv-informed prior is adapted from `dNdScv`, see Martincorena I, et al. [Universal Patterns of Selection in Cancer and Somatic Tissues](https://www.cell.com/cell/fulltext/S0092-8674(17)31136-4). Cell (2017).
+
